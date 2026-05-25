@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/lyali/Study/PythonOOP/HW4/**)",
+      "Read(//c/Users/lyali/Study/PythonOOP/HW3/**)"
+    ]
+  }
+}
